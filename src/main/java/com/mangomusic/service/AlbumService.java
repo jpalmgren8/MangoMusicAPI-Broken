@@ -51,7 +51,7 @@ public class AlbumService {
 
         Map<String, Album> playsMap = new HashMap<>();
 
-        map.put(album.getTitle(), album);
+        playsMap.put(album.getTitle(), album);
 
         return playsMap;
     }

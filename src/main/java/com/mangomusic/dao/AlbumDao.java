@@ -41,7 +41,7 @@ public class AlbumDao {
     }
 
     // getAlbumCount method will go here for feature #1
-    
+
     public Album getAlbumById(int albumId) {
         String query = "SELECT al.album_id, al.artist_id, al.title, al.release_year, ar.name as artist_name " +
                 "FROM albums al " +
